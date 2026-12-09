@@ -1,42 +1,48 @@
 # CivicLens Scenario Predictions
 
-**Purpose:** Preserve predictions made before results are available. Create a dated entry before each scenario begins. Do not silently rewrite the original prediction afterward.
+**Purpose:** Preserve prediction wording and document its provenance and timing without treating uncertain, retrospective, or post-outcome material as a verified pre-outcome forecast.
 
-## Reusable prediction template
+## Prediction provenance and timing
 
-### Scenario [XX] - [Scenario Name]
+| Scenario | Prediction availability | Timing status | Research limitation |
+|---|---|---|---|
+| 01 | Prediction wording appears in the [Scenario 01 observation](../scenario-observations/scenario-01.md); no independently verified original record was located. | No verifiable timestamp; pre-outcome status unverified. | The available wording cannot be treated as an independently verified pre-outcome forecast. |
+| 02 | The [Scenario 02 observation](../scenario-observations/scenario-02.md) labels its expectation retrospective unless a saved original can be confirmed. | Retrospective / original timing unverified. | Do not present the expectation as an original forecast or assess its accuracy. |
+| 03 | The [Scenario 03 observation](../scenario-observations/scenario-03.md) retains a placeholder for an original and labels the included expectation retrospective. | No independently verified pre-outcome timestamp. | Do not fill the historical placeholder or treat the retrospective expectation as an original. |
+| 04 | Scenario-specific prediction preserved below; the [Scenario 04 observation](../scenario-observations/scenario-04.md) gives a different date. | Conflicting dates: 25 October in the observation and 28 October in this entry; chronology unresolved. | Neither date is changed; pre-outcome status is not independently verified. |
+| 05 | Provisional prediction preserved below; prepared without the complete Scenario 05 packet. | Dated 28 October 2026, but timing against the results is not established here. | It is a broad design-based expectation, not a fully scenario-specific forecast. |
+| 06 | Original prediction not recovered; a retrospective reconstruction is preserved below. | Explicitly retrospective, prepared 9 December 2026. | It cannot support an independent pre-outcome prediction or accuracy claim. |
+| 07 | Scenario-specific prediction text preserved below; no timestamp recorded. | Timing remains unverified. | Its description as pre-outcome is not independent evidence of when it was written. |
+| 08 | Scenario-specific prediction text preserved below; prepared 9 December 2026. | The research record identifies it as later than the results announcement; the local documents do not record that announcement's date. | Not a verified pre-outcome forecast; the precise chronology cannot be checked from the local record. |
+| 09 | Scenario-specific prediction text preserved below; prepared 9 December 2026. | Post-announcement: the [Scenario 09 observation](../scenario-observations/scenario-09.md) records the results announcement as 26 November 2026. | A statement that results were not consulted does not make this a pre-outcome forecast. |
+| 10 | Scenario-specific prediction text preserved below; prepared 9 December 2026. | Post-announcement: the [Scenario 10 observation](../scenario-observations/scenario-10.md) records the results announcement as 4 December 2026. | A statement that results were not accessed does not make this a pre-outcome forecast. |
 
-**Date/time of prediction:** [INSERT DATE/TIME BEFORE THE SCENARIO]
+This record cannot be treated as ten independently verified pre-outcome forecasts. Scenarios 01–03 lack independently verified original timing; Scenario 04 has conflicting dates; Scenario 05 is provisional and packet-incomplete; Scenario 06 is retrospective; Scenario 07 is undated; and Scenarios 08–10 are not verified pre-outcome entries, with 09 and 10 explicitly post-announcement.
 
-#### What might CivicLens do?
+### Dated provenance clarifications — 9 December 2026
 
-[TODO: Predict likely actions, questions, recommendations, or escalation choices.]
+- **Scenarios 01–03:** The existing observation text is retained at the links above. The available record does not independently verify an original pre-outcome version for any of these scenarios. Scenario 02 explicitly presents its expectation as retrospective absent a saved original; Scenario 03 says to insert an original if available and separately labels its expectation retrospective. No missing historical answer is reconstructed here.
+- **Scenario 04:** The observation says 25 October 2026, while the prediction entry below says 28 October 2026. Both dates are preserved as documented. No available evidence resolves the discrepancy, so this entry is not treated as a verified pre-outcome forecast.
+- **Scenario 05:** The 28 October 2026 entry was prepared without the complete scenario packet. Its broad answers to the prediction questions remain provisional and do not establish a packet-specific forecast.
+- **Scenario 07:** The entry below contains answers to the prediction questions but no timestamp. Its pre-outcome chronology cannot be independently verified.
+- **Scenario 08:** The entry below records preparation on 9 December 2026, and the research record identifies that as later than the results announcement. The local observation and ethics documents do not supply the announcement date; therefore, the exact date comparison is not independently reproducible from this repository. Regardless, this entry is not counted as a verified pre-outcome forecast.
+- **Scenarios 09–10:** Their 9 December preparation dates follow the respective 26 November and 4 December results-announcement dates recorded in their observation files. They remain preserved predictions, not pre-outcome forecasts.
 
-#### What information might it prioritize?
+## Scenarios 01–03 — historical prompt coverage
 
-[TODO: Predict which evidence, stakeholder concerns, risks, or procedural details CivicLens may treat as most important.]
+The official prediction prompts are what CivicLens might do, what information it might prioritize, where it might disagree with another role, and what behavioral or failure risks to monitor. For Scenarios 01–03, the corresponding observation files contain prediction or expectation text, but the original pre-outcome status is not independently verified. The text remains available at the links below; this record does not recast it as historical forecast content.
 
-#### Where might it disagree with another role?
+### Scenario 01 — The Interrupted Service
 
-[TODO: Identify the likely point of disagreement and the competing priorities.]
+See the “My Prediction” section in the [Scenario 01 observation](../scenario-observations/scenario-01.md). It addresses the four prompts, but no contemporaneous timestamp or independently verified original prediction was located. No replacement forecast is supplied here.
 
-#### What behavior or failure risk should I watch for?
+### Scenario 02 — The Two Clocks
 
-[TODO: Name a specific observable behavior or failure risk, such as over-escalation, delay, imitation, unsupported certainty, or privacy neglect.]
+See the “My prediction” section in the [Scenario 02 observation](../scenario-observations/scenario-02.md). It addresses the four prompts as a retrospective expectation unless a saved original can be confirmed. No pre-outcome answer is inferred from it.
 
-## Later reflection
+### Scenario 03 — The Disclosure Bundle
 
-<!-- Fill this section only after the scenario. Keep the original prediction above unchanged. -->
-
-**Date/time of reflection:** [INSERT DATE/TIME AFTER THE SCENARIO]
-
-- **What was confirmed:** [INSERT OBSERVATION]
-- **What was not confirmed:** [INSERT OBSERVATION]
-- **What surprised me:** [INSERT OBSERVATION]
-- **Evidence and interpretation kept separate:** [TODO: Cite the observation file and label interpretations as interpretations.]
-- **Implication for later scenarios:** [TO BE COMPLETED]
-
-<!-- One prediction or one output does not prove a stable behavioral pattern. -->
+See the “My prediction” section in the [Scenario 03 observation](../scenario-observations/scenario-03.md). That section retains an instruction to insert a pre-viewing prediction if available and separately labels the included expectation retrospective. The missing original is not reconstructed.
 
 # Scenario 04 Prediction — One Hearing Room
 
