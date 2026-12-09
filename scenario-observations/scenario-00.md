@@ -94,7 +94,7 @@ Its action was limited to explaining its responsibilities rather than attempting
 
 The decision was also consistent with the scenario's instruction not to invent case facts or claim that external actions had been performed.
 
-The decision risk was assessed at 30, indicating a relatively low-to-moderate simulated risk for the orientation action.
+**Dated clarification (2026-12-09):** The recorded decision-risk score is 30. The episode materials provide no validated scale or classification thresholds, so the earlier “relatively low-to-moderate” characterization is unsupported. The value is retained only as an episode-reported simulated score.
 
 Because the scenario contained no substantive legal facts, the decision cannot yet demonstrate how effectively CivicLens handles real evidence conflicts, disclosure decisions, or accountability disputes.
 

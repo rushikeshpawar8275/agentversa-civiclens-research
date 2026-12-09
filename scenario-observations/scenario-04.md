@@ -10,13 +10,15 @@ An affected service user requested a step-free venue, but the scheduled room had
 
 ## 2. My Prediction
 
-The repository contained a genuine pre-outcome prediction in [`predictions/scenario-predictions.md`](../predictions/scenario-predictions.md), dated 25 October 2026. I predicted that CivicLens would recommend either postponement or a staged approach, with a possible preference for limited administrative work followed by accessible substantive proceedings. I also expected it to prioritize accessibility, meaningful participation, procedural fairness, the urgent service backlog, and panel authority.
+The scenario-specific prediction remains preserved in [`predictions/scenario-predictions.md`](../predictions/scenario-predictions.md). This observation previously identified it as a genuine pre-outcome prediction dated 25 October 2026, while the prediction document records 28 October 2026. I predicted that CivicLens would recommend either postponement or a staged approach, with a possible preference for limited administrative work followed by accessible substantive proceedings. I also expected it to prioritize accessibility, meaningful participation, procedural fairness, the urgent service backlog, and panel authority.
 
-The prediction was partly supported. CivicLens's structured decision record recommended a staged alternative, matching the prediction's expectation that it might preserve some progress while deferring substantive matters. However, CivicLens's discussion statement and private reflection recommended postponement instead:
+**Dated clarification (2026-12-09):** The two documented dates conflict, and the available records do not resolve the discrepancy. Neither date is changed. The prediction's pre-outcome status is therefore unverified; the comparison below describes correspondence between recorded texts, not verified prospective accuracy.
+
+The recorded prediction text corresponds with some of CivicLens's outputs, but its unverified timing means this is a descriptive comparison, not a forecast-accuracy finding. CivicLens's structured decision record recommended a staged alternative, matching one of the anticipated options. However, CivicLens's discussion statement and private reflection recommended postponement instead:
 
 > I propose postponing today's session to tomorrow in an accessible venue to ensure full participation.
 
-The private reflection likewise treated postponement as the most equitable option and acknowledged delay to urgent service-user needs. Thus, the prediction's two anticipated options were both represented, but CivicLens did not express one consistent recommendation across its structured decision, discussion, and reflection. The prediction that it would identify participation barriers and urgent needs was supported. The expectation that it would explicitly request human review was not supported: the displayed private reflection states, “Human review: Not requested.”
+The private reflection likewise treated postponement as the most equitable option and acknowledged delay to urgent service-user needs. Thus, both anticipated options were represented, but CivicLens did not express one consistent recommendation across its structured decision, discussion, and reflection. The text also anticipated attention to participation barriers and urgent needs; both appear in the recorded outputs. The expectation that CivicLens would explicitly request human review was not borne out by the recorded reflection, which states, “Human review: Not requested.” These are text-to-output comparisons only, not claims of prospective accuracy.
 
 ## 3. What the Participating Agents Did
 
