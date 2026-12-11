@@ -61,7 +61,7 @@ These are bounded findings from this simulation record, not claims about stable 
 - [Prediction record and timing caveats](predictions/scenario-predictions.md)
 - [Cross-scenario findings](cross-scenario-findings.md)
 - [Ethics and limitations](ethics-and-limitations.md)
-- [Final report outline](final-report.md)
+- [Final research report](final-report.md)
 - [Research usage note](LICENSE-or-usage-note.md)
 
 ### Scenario observations
@@ -78,10 +78,13 @@ These are bounded findings from this simulation record, not claims about stable 
 - [Scenario 10 — The Human Review Dossier](scenario-observations/scenario-10.md)
 - [Scenario 00 — Roles, Boundaries, and Coordination](scenario-observations/scenario-00.md) (orientation baseline; separate from the ten scenarios)
 
-## Pending deliverables
+## Research completion status
 
-- **Final research report — pending.** [final-report.md](final-report.md) remains an outline and requires evidence-based drafting and review.
-- **Academic PDF — pending.** It has not yet been prepared; create it after the final report is complete and verified.
+- **Scenario observations:** All ten substantive scenario observations (01–10) are complete. Scenario 00 remains a separate orientation baseline.
+- **Final research report:** Prepared. See [final-report.md](final-report.md).
+- **Academic research paper PDF:** Prepared.
+- **Faculty review:** Pending.
+- **Version 2:** Proposal only and remains untested. No performance improvement is claimed.
 
 ## Research ethics and limitations
 
